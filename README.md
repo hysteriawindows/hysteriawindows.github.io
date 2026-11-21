@@ -1,4 +1,4 @@
-# 「11月14日」最高速度21.2M/S，2026年Hysteria每天更新免费机场订阅节点链接  更新时间 2026-11-14 10:04:12
+# 「11月21日」最高速度19.5M/S，2026年Hysteria每天更新免费机场订阅节点链接  更新时间 2026-11-21 09:00:27
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://hysteriawindows.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://hysteriawindows.github.io/uploads/2026/11/0-20261114.yaml
-- https://hysteriawindows.github.io/uploads/2026/11/1-20261114.yaml
-- https://hysteriawindows.github.io/uploads/2026/11/2-20261114.yaml
-- https://hysteriawindows.github.io/uploads/2026/11/3-20261114.yaml
-- https://hysteriawindows.github.io/uploads/2026/11/4-20261114.yaml
+- https://hysteriawindows.github.io/uploads/2026/11/0-20261121.yaml
+- https://hysteriawindows.github.io/uploads/2026/11/1-20261121.yaml
+- https://hysteriawindows.github.io/uploads/2026/11/2-20261121.yaml
+- https://hysteriawindows.github.io/uploads/2026/11/3-20261121.yaml
+- https://hysteriawindows.github.io/uploads/2026/11/4-20261121.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://hysteriawindows.github.io/uploads/2026/11/0-20261114.txt
-- https://hysteriawindows.github.io/uploads/2026/11/1-20261114.txt
-- https://hysteriawindows.github.io/uploads/2026/11/2-20261114.txt
-- https://hysteriawindows.github.io/uploads/2026/11/3-20261114.txt
-- https://hysteriawindows.github.io/uploads/2026/11/4-20261114.txt
+- https://hysteriawindows.github.io/uploads/2026/11/0-20261121.txt
+- https://hysteriawindows.github.io/uploads/2026/11/1-20261121.txt
+- https://hysteriawindows.github.io/uploads/2026/11/2-20261121.txt
+- https://hysteriawindows.github.io/uploads/2026/11/3-20261121.txt
+- https://hysteriawindows.github.io/uploads/2026/11/4-20261121.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://hysteriawindows.github.io/uploads/2026/11/20261114.json
+- https://hysteriawindows.github.io/uploads/2026/11/20261121.json
 
 ## 更多Clash节点订阅 ：
 
